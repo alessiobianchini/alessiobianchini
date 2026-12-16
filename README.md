@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F6FEB&height=190&section=header&text=Alessio%20Bianchini&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=Software%20Architect%20%C2%B7%20Cloud-Native%20%C2%B7%20AI%20Engineering&descAlignY=58&descSize=16" alt="Alessio Bianchini — Software Architect · Cloud-Native · AI Engineering" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F6FEB&height=190&section=header&text=Alessio%20Bianchini&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=Software%20Architect%20%C2%B7%20Cloud-Native%20%C2%B7%20Full-Stack&descAlignY=58&descSize=16" alt="Alessio Bianchini — Software Architect · Cloud-Native · Full-Stack" />
 </p>
 
-<h3 align="center">Software Architect building resilient cloud &amp; AI systems.</h3>
+<h3 align="center">Software Architect building resilient, maintainable systems.</h3>
 
 <p align="center">
   <a href="https://alessiobianchini.me"><img src="https://img.shields.io/badge/Website-alessiobianchini.me-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -56,8 +56,9 @@ My work sits at the intersection of **software architecture**, **cloud-native pl
 
 - **Architecture** — domain-driven boundaries, API and event architecture, decoupling where it improves delivery
 - **Cloud platforms** — cloud operating model, resilience, observability, cost efficiency, secure-by-default
-- **AI engineering** — production-grade GenAI and agentic systems with evaluation loops, safety, governance and traceability
+- **Web & application engineering** — Angular, TypeScript and .NET applications built for performance and long-term evolution
 - **Delivery excellence** — CI/CD quality gates, release reliability, developer productivity
+- **AI integration** — where it adds real value, with clear governance
 
 ---
 
@@ -80,12 +81,6 @@ My work sits at the intersection of **software architecture**, **cloud-native pl
   <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <br/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure AI" />
-  <img src="https://img.shields.io/badge/Copilot%20Studio-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Copilot Studio" />
-  <img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google ADK" />
-  <img src="https://img.shields.io/badge/Semantic%20Kernel-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Semantic Kernel" />
 </p>
 
 ---
@@ -94,28 +89,24 @@ My work sits at the intersection of **software architecture**, **cloud-native pl
 
 |  |  |
 | --- | --- |
+| <a href="https://certificates.dev/angular/certificates/2a95aae2-6604-4959-8179-d871cd534153"><img src="https://www.angulartraining.com/images/badges/Certification%20Badge%20-%20Level%203.png" width="62" alt="Senior Angular Developer" /></a> | [**Senior Angular Developer**](https://certificates.dev/angular/certificates/2a95aae2-6604-4959-8179-d871cd534153)<br/><sub>Certificates.dev</sub> |
 | <a href="https://www.credly.com/badges/e1733f14-c810-4c94-824c-71b8db5c90dc"><img src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" width="62" alt="Claude Certified Architect - Foundations" /></a> | [**Claude Certified Architect – Foundations**](https://www.credly.com/badges/e1733f14-c810-4c94-824c-71b8db5c90dc)<br/><sub>Anthropic · 2026</sub> |
-| <a href="https://www.credly.com/badges/edd7f025-6259-4e49-82a5-5f72760583ee"><img src="https://images.credly.com/images/d8bc1ecf-6369-4bf9-8920-84169b35d918/blob" width="62" alt="Claude Partner Badge - Claude Code" /></a> | [**Claude Partner Badge – Claude Code**](https://www.credly.com/badges/edd7f025-6259-4e49-82a5-5f72760583ee)<br/><sub>Anthropic · 2026</sub> |
 | <a href="https://www.credly.com/badges/5d67a412-2ab5-40e7-8e5e-22384e204f49"><img src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="62" alt="Generative AI Leader" /></a> | [**Generative AI Leader**](https://www.credly.com/badges/5d67a412-2ab5-40e7-8e5e-22384e204f49)<br/><sub>Google Cloud · 2026</sub> |
 | <a href="https://learn.microsoft.com/api/credentials/share/en-us/AlessioBianchini/1342DD1A9F6FD3CD?sharingId=5B638BA32A61F59E"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="62" alt="Azure AI Engineer Associate" /></a> | [**Azure AI Engineer Associate**](https://learn.microsoft.com/api/credentials/share/en-us/AlessioBianchini/1342DD1A9F6FD3CD?sharingId=5B638BA32A61F59E)<br/><sub>Microsoft · 2025</sub> |
-| <a href="https://learn.microsoft.com/api/credentials/share/en-us/AlessioBianchini/B45CFA4E35740AFB?sharingId=5B638BA32A61F59E"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="62" alt="Azure AI Fundamentals" /></a> | [**Azure AI Fundamentals**](https://learn.microsoft.com/api/credentials/share/en-us/AlessioBianchini/B45CFA4E35740AFB?sharingId=5B638BA32A61F59E)<br/><sub>Microsoft · 2025</sub> |
-| <a href="https://certificates.dev/angular/certificates/2a95aae2-6604-4959-8179-d871cd534153"><img src="https://www.angulartraining.com/images/badges/Certification%20Badge%20-%20Level%203.png" width="62" alt="Senior Angular Developer" /></a> | [**Senior Angular Developer**](https://certificates.dev/angular/certificates/2a95aae2-6604-4959-8179-d871cd534153)<br/><sub>Certificates.dev</sub> |
 
 <details>
-<summary><b>Microsoft Applied Skills &amp; more badges</b></summary>
+<summary><b>More badges &amp; skills</b></summary>
 <br/>
 
-**Microsoft Applied Skills**
-- Create agents in Microsoft Copilot Studio (APL-7008)
-- Implement knowledge mining with Azure AI Search (APL-3022)
-- Create an AI agent (APL-3031)
-- Build a natural language processing solution with Azure AI Language (APL-3003)
+**Google Cloud** — Build Infrastructure with Terraform · Manage Kubernetes · Serverless on Cloud Run · Cloud Security Fundamentals · Secure Networking · Load Balancing
 
-**Google Cloud skill badges** — Engineer AI Agents with ADK · Develop Serverless Applications on Cloud Run · Build Infrastructure with Terraform · Implement Cloud Security Fundamentals · Build a Secure Google Cloud Network · Manage Kubernetes in Google Cloud · Automate Data Capture at Scale with Document AI · and more
+**The Linux Foundation** — Introduction to Kubernetes · Serverless on Kubernetes · Cilium · OpenAPI Fundamentals · OWASP Top 10 · Security for Software Development Managers
 
-**MongoDB** — Building AI Agents · RAG Apps · AI-Powered Vector Search · Memory for AI Applications · Schema Design Patterns · Indexing & Aggregation
+**MongoDB** — Schema Design Patterns · Indexing · Aggregation · From SQL to the Document Model
 
-**The Linux Foundation** — Introduction to Kubernetes · Serverless on Kubernetes · Cilium · OpenAPI Fundamentals · OWASP Top 10 · Security for Software Development Managers · and more
+**Microsoft** — Azure AI Fundamentals · Applied Skills (Copilot Studio, Azure AI Search, Azure AI Language)
+
+**Anthropic** — Claude Partner Badge – Claude Code
 
 👉 Full, always up-to-date list on [Credly](https://www.credly.com/users/alessio-bianchini.c9155f98), [Microsoft Learn](https://learn.microsoft.com/en-us/users/alessiobianchini) and [alessiobianchini.me](https://alessiobianchini.me).
 
@@ -155,7 +146,7 @@ My work sits at the intersection of **software architecture**, **cloud-native pl
 
 ## 📫 Let's build resilient systems
 
-Software architecture advisory, cloud-native platforms and AI product engineering.
+Software architecture advisory, cloud-native platforms and product engineering.
 
 - 🌐 **Website:** [alessiobianchini.me](https://alessiobianchini.me)
 - 💼 **LinkedIn:** [linkedin.com/in/alessiobianchini](https://www.linkedin.com/in/alessiobianchini)
