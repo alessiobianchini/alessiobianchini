@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F6FEB&height=190&section=header&text=Alessio%20Bianchini&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=Software%20Architect%20%C2%B7%20Cloud-Native%20%C2%B7%20Full-Stack&descAlignY=58&descSize=16" alt="Alessio Bianchini — Software Architect · Cloud-Native · Full-Stack" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F6FEB&height=190&section=header&text=Alessio%20Bianchini&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=Software%20Architect%20%C2%B7%20Cloud-Native%20%C2%B7%20Full-Stack&descAlignY=58&descSize=16" alt="Alessio Bianchini, Software Architect · Cloud-Native · Full-Stack" />
 </p>
-
-<h3 align="center">Software Architect building resilient, maintainable systems.</h3>
 
 <p align="center">
   <a href="https://alessiobianchini.me"><img src="https://img.shields.io/badge/Website-alessiobianchini.me-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -13,56 +11,17 @@
   <a href="https://stackoverflow.com/users/11152425"><img src="https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
 </p>
 
----
+## Hi, I'm Alessio
 
-## 👋 About me
+I'm a Software Architect at [DOIT Consulting](https://github.com/DOIT-consulting). I came to architecture from hands-on development, mostly TypeScript, Angular and .NET, and I still like to stay close to the code.
 
-I'm a **Software Architect** at **[DOIT Consulting](https://github.com/DOIT-consulting)**, focused on developer experience, performance and maintainability.
+These days I spend most of my time helping teams design systems that hold up in production and are still easy to change a couple of years later. That usually means drawing sensible boundaries between services, agreeing on API contracts early, and setting up pipelines and monitoring so problems show up before users notice them. When AI fits a project I'm happy to bring it in, as long as it solves a real problem.
 
-My work sits at the intersection of **software architecture**, **cloud-native platforms** and **product delivery**. I care about clear systems, strong feedback loops and measurable outcomes, and I prefer solutions that stay simple under real-world constraints: technical quality and user value should move together, not as trade-offs.
+The rule I try to stick to: build with intent, keep the system understandable, measure what matters.
 
-> *Build with intent. Keep the system understandable. Measure what matters.*
+## What I work with
 
-| 🧭 Focus | ☁️ Platform | 🎯 Mindset |
-| --- | --- | --- |
-| **Software architecture** — scalable decisions, clear system boundaries, resilient implementation patterns. | **Cloud-native delivery** — Kubernetes, APIs and automation pipelines that keep delivery fast and reliable. | **Product-minded execution** — technical decisions tied to user value, delivery speed and long-term maintainability. |
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**What I deliver**
-- Target architectures aligned to business outcomes and constraints
-- Integration strategies with explicit contracts and ownership boundaries
-- Platform standards that improve reliability, security and delivery speed
-- Decision records and governance models teams can actually execute
-
-</td>
-<td valign="top" width="50%">
-
-**How I work**
-- Define outcomes before solutions
-- Ship early, observe and iterate quickly
-- Use metrics to guide technical decisions
-- Prioritize clarity in code and communication
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧩 Focus areas
-
-- **Architecture** — domain-driven boundaries, API and event architecture, decoupling where it improves delivery
-- **Cloud platforms** — cloud operating model, resilience, observability, cost efficiency, secure-by-default
-- **Web & application engineering** — Angular, TypeScript and .NET applications built for performance and long-term evolution
-- **Delivery excellence** — CI/CD quality gates, release reliability, developer productivity
-- **AI integration** — where it adds real value, with clear governance
-
----
-
-## 🛠️ Tech stack
+Angular and TypeScript on the front end, C# and .NET on the back end, with Python and Node.js when they're the better fit. On the infrastructure side, Azure and Google Cloud, Kubernetes, Terraform and GitHub Actions.
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -83,9 +42,7 @@ My work sits at the intersection of **software architecture**, **cloud-native pl
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
----
-
-## 🏅 Certifications
+## Certifications
 
 |  |  |
 | --- | --- |
@@ -94,62 +51,21 @@ My work sits at the intersection of **software architecture**, **cloud-native pl
 | <a href="https://www.credly.com/badges/5d67a412-2ab5-40e7-8e5e-22384e204f49"><img src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="62" alt="Generative AI Leader" /></a> | [**Generative AI Leader**](https://www.credly.com/badges/5d67a412-2ab5-40e7-8e5e-22384e204f49)<br/><sub>Google Cloud · 2026</sub> |
 | <a href="https://learn.microsoft.com/api/credentials/share/en-us/AlessioBianchini/1342DD1A9F6FD3CD?sharingId=5B638BA32A61F59E"><img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="62" alt="Azure AI Engineer Associate" /></a> | [**Azure AI Engineer Associate**](https://learn.microsoft.com/api/credentials/share/en-us/AlessioBianchini/1342DD1A9F6FD3CD?sharingId=5B638BA32A61F59E)<br/><sub>Microsoft · 2025</sub> |
 
-<details>
-<summary><b>More badges &amp; skills</b></summary>
-<br/>
+Besides these I have more than 40 badges on [Credly](https://www.credly.com/users/alessio-bianchini.c9155f98), mostly Google Cloud, Linux Foundation and MongoDB courses on things like Kubernetes, Terraform, networking and security, plus a few Microsoft Applied Skills. The full list is on Credly, [Microsoft Learn](https://learn.microsoft.com/en-us/users/alessiobianchini) and my [website](https://alessiobianchini.me).
 
-**Google Cloud** — Build Infrastructure with Terraform · Manage Kubernetes · Serverless on Cloud Run · Cloud Security Fundamentals · Secure Networking · Load Balancing
+## Some things I've built
 
-**The Linux Foundation** — Introduction to Kubernetes · Serverless on Kubernetes · Cilium · OpenAPI Fundamentals · OWASP Top 10 · Security for Software Development Managers
+- [DesktopAgent](https://github.com/alessiobianchini/DesktopAgent): a local desktop automation agent written in .NET, with OS adapters over gRPC, UI-tree based automation (OCR as a fallback) and a small chat UI in the system tray.
+- [outlook-openai-add-in](https://github.com/alessiobianchini/outlook-openai-add-in): an Outlook add-in in React and Office.js that calls the OpenAI APIs from inside the mailbox.
+- [ng-template-editor](https://github.com/alessiobianchini/ng-template-editor) and [ng-pattern-mask](https://github.com/alessiobianchini/ng-pattern-mask): two small Angular libraries, a text template editor and an input mask.
+- [nativescript-base-64-manager](https://github.com/alessiobianchini/nativescript-base-64-manager): a Base64 plugin for NativeScript.
 
-**MongoDB** — Schema Design Patterns · Indexing · Aggregation · From SQL to the Document Model
-
-**Microsoft** — Azure AI Fundamentals · Applied Skills (Copilot Studio, Azure AI Search, Azure AI Language)
-
-**Anthropic** — Claude Partner Badge – Claude Code
-
-👉 Full, always up-to-date list on [Credly](https://www.credly.com/users/alessio-bianchini.c9155f98), [Microsoft Learn](https://learn.microsoft.com/en-us/users/alessiobianchini) and [alessiobianchini.me](https://alessiobianchini.me).
-
-</details>
-
-<p>
-  <img src="https://img.shields.io/badge/Credly-40%2B%20verified%20badges-FF6B00?style=flat-square&logo=credly&logoColor=white" alt="40+ Credly badges" />
-  <img src="https://img.shields.io/badge/Microsoft%20Learn-Level%2011%20%C2%B7%20200k%2B%20XP-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Learn Level 11" />
-  <img src="https://img.shields.io/badge/Google%20Cloud%20Skills-Gold%20League-F9AB00?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Skills Boost Gold League" />
-</p>
-
----
-
-## 🚀 Selected open source
-
-| Project | Description |
-| --- | --- |
-| [**DesktopAgent**](https://github.com/alessiobianchini/DesktopAgent) | Safety-first local desktop automation agent: cross-platform .NET core, OS adapters via gRPC, UI-tree-first automation with OCR fallback, tray chat UI. |
-| [**outlook-openai-add-in**](https://github.com/alessiobianchini/outlook-openai-add-in) | Outlook add-in built with React and Office.js that integrates OpenAI APIs into the mailbox. |
-| [**ng-template-editor**](https://github.com/alessiobianchini/ng-template-editor) | Angular text template editor. |
-| [**ng-pattern-mask**](https://github.com/alessiobianchini/ng-pattern-mask) | Pattern-based input masking for Angular. |
-| [**nativescript-base-64-manager**](https://github.com/alessiobianchini/nativescript-base-64-manager) | Base64 manager plugin for NativeScript. |
-
-<p align="center">
-  <a href="https://github.com/alessiobianchini?tab=repositories"><img src="https://img.shields.io/badge/All%20repositories-%E2%86%92-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
-</p>
-
----
-
-## 📊 GitHub snapshot
+The rest is in my [repositories](https://github.com/alessiobianchini?tab=repositories).
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alessiobianchini&theme=github" alt="GitHub profile summary" />
 </p>
 
----
+## Get in touch
 
-## 📫 Let's build resilient systems
-
-Software architecture advisory, cloud-native platforms and product engineering.
-
-- 🌐 **Website:** [alessiobianchini.me](https://alessiobianchini.me)
-- 💼 **LinkedIn:** [linkedin.com/in/alessiobianchini](https://www.linkedin.com/in/alessiobianchini)
-- 📧 **Email:** [abianchini.it@gmail.com](mailto:abianchini.it@gmail.com)
-- 🧠 **Stack Overflow:** [stackoverflow.com/users/11152425](https://stackoverflow.com/users/11152425)
-- 🪪 **OpenProfile:** [openprofile.dev/profile/alessio.bianchini](https://openprofile.dev/profile/alessio.bianchini)
+If you want to talk about architecture, cloud platforms or a project you're working on, the easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/alessiobianchini) or [email](mailto:abianchini.it@gmail.com). You can also find me on [Stack Overflow](https://stackoverflow.com/users/11152425) and on [alessiobianchini.me](https://alessiobianchini.me).
